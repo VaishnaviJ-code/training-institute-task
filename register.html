@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT Training Institute | Register</title>
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <h1>IT Training Institute</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="register.html" class="active">Register</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="register-bg">
+    <main class="register-section">
+      <h2>Register for a Course</h2>
+      <form>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="qualification">Qualification:</label>
+        <select id="qualification" name="qualification" required>
+          <option value="">--Select Qualification--</option>
+          <option value="10th">10th Grade</option>
+          <option value="12th">12th Grade</option>
+          <option value="diploma">Diploma</option>
+          <option value="bachelor">Bachelor's Degree</option>
+          <option value="master">Master's Degree</option>
+          <option value="other">Other</option>
+        </select>
+
+        <label for="course">Select Course:</label>
+        <select id="course" name="course" required>
+          <option value="">--Choose a Course--</option>
+          <option>Web Development</option>
+          <option>Python Programming</option>
+          <option>Data Science</option>
+          <option>Mobile App Development</option>
+          <option>Cybersecurity Basics</option>
+          <option>Cloud Computing</option>
+          <option>Full-Stack Development</option>
+          <option>.NET Development</option>
+        </select>
+
+        <button type="submit">Register</button>
+      </form>
+    </main>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 IT Training Institute. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
